@@ -1,11 +1,13 @@
 # Richard Whitney
 
-Director of Platform Automation. I build cloud platforms, and the tooling that lets AI agents work on them without burning context or bypassing controls.
+Director of Platform Automation. I build cloud platforms, and the tooling that lets AI agents work on them without burning context or bypassing controls. The rule across everything here: agents make the work faster; tests, reviewers and openly listed gaps make it right.
 
 [Writing (Medium)](https://medium.com/@rb1whitney) | [LinkedIn](https://www.linkedin.com/in/richard-whitney-0393b11a/)
 
+**Latest:** [Your Laptop Cluster Isn't the Cloud](https://medium.com/@rb1whitney/your-laptop-cluster-isnt-the-cloud-0e86f0030443) (December 2026)
+
 [![ast-context-map tests](https://img.shields.io/github/actions/workflow/status/rb1whitney/ast-context-map/test.yml?branch=main&label=ast-context-map%20tests&style=flat-square)](https://github.com/rb1whitney/ast-context-map/actions/workflows/test.yml) [![vault_controller CI](https://img.shields.io/github/actions/workflow/status/rb1whitney/vault_controller/ci.yml?branch=main&label=vault_controller%20CI&style=flat-square)](https://github.com/rb1whitney/vault_controller/actions/workflows/ci.yml) [![cloud-boot-app CI](https://img.shields.io/github/actions/workflow/status/rb1whitney/cloud-boot-app/ci.yml?branch=master&label=cloud-boot-app%20CI&style=flat-square)](https://github.com/rb1whitney/cloud-boot-app/actions/workflows/ci.yml) [![factory lint](https://img.shields.io/github/actions/workflow/status/rb1whitney/agentic-project-factory/lint.yml?branch=master&label=factory%20lint&style=flat-square)](https://github.com/rb1whitney/agentic-project-factory/actions/workflows/lint.yml) [![managed-cloud-infra security](https://img.shields.io/github/actions/workflow/status/rb1whitney/managed-cloud-infra/trivy-security.yml?branch=main&label=managed-cloud-infra%20security&style=flat-square)](https://github.com/rb1whitney/managed-cloud-infra/actions/workflows/trivy-security.yml)
-[![Research](https://img.shields.io/badge/research-18_findings,_115_runs-2ea043?style=flat-square)](https://github.com/rb1whitney/ast-context-map/blob/main/research/graph-of-graphs/FINDINGS.md) [![Medium articles](https://img.shields.io/badge/Medium_articles-5-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@rb1whitney) [![PRs merged in own repos](https://img.shields.io/badge/PRs_merged_own_repos-84-8957e5?style=flat-square)](https://github.com/pulls?q=is%3Apr+author%3Arb1whitney+is%3Amerged)
+[![Research](https://img.shields.io/badge/research-18_findings,_115_runs-2ea043?style=flat-square)](https://github.com/rb1whitney/ast-context-map/blob/main/research/graph-of-graphs/FINDINGS.md) [![Medium articles](https://img.shields.io/badge/Medium_articles-5-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@rb1whitney)
 
 ## What I work on
 
