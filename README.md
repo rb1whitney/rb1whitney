@@ -6,6 +6,14 @@ This page is the rabbit holes. I'm not an expert in most of what's here. I'm cur
 
 ## Questions I've been chasing
 
+**Why not just double down on one coding harness?**
+Because one vendor picks your models, and one model misses its own blind spots. I built three standalone plugins sharing one file-based board so Claude Code, Antigravity and pi can plan, argue with proof and review each other without me copying messages between terminals. Three copies of the same model just agreed on a nonexistent error in 58 seconds — it takes a different model, and a problem big enough to split.
+[The story](https://medium.com/@rb1whitney/one-harness-is-the-easy-answer-its-also-wrong-af6cd0ed273e) · [claude-swarm-bridge](https://github.com/rb1whitney/claude-swarm-bridge) · [agy-swarm-bridge](https://github.com/rb1whitney/agy-swarm-bridge) · [pi-swarm-bridge](https://github.com/rb1whitney/pi-swarm-bridge)
+
+**What part of the work can't you hand to an agent?**
+The journey. Agents moved an app from my laptop to GKE in less than a day, and they can out-produce me on volume every time. The learning still came from proving it out, staying curious a little longer, and giving teams room to learn instead of competing with a machine at being a flood.
+[The story](https://medium.com/@rb1whitney/you-can-hand-off-the-work-not-the-journey-2b3c040d8064)
+
 **Do coding agents work better with a map of the code, or is search enough?**
 I ran 115 small agent tests for $1.15. Search beat the first graph tool I tried. A single, narrower graph query then cost about a third as much as search, but its answers were a bit less accurate. Agents also trusted the graph and rarely checked it.
 [The story](https://medium.com/@rb1whitney/semantic-code-graphs-work-thats-the-problem-d76d4552e6b9) · [What I found, and what not to claim](https://github.com/rb1whitney/ast-context-map/blob/main/research/graph-of-graphs/FINDINGS.md) · [ast-context-map](https://github.com/rb1whitney/ast-context-map)
@@ -28,7 +36,7 @@ No article, just a rabbit hole into Z3, AWS and GCP.
 
 ## Still wondering
 
-- Do three coding agents beat one good one, or do they just agree with each other?
+- Can a shared agent board reach past one machine without turning into a heavy control plane?
 - How do you get an agent to doubt an answer that looks right?
 - How much platform is too much for the team that has to use it?
 
@@ -38,6 +46,8 @@ If you've worked on any of these, or think I got something wrong, open an issue.
 
 | Question | Code | Writing |
 | --- | --- | --- |
+| One coding harness or a team? | [claude-swarm-bridge](https://github.com/rb1whitney/claude-swarm-bridge), [agy-swarm-bridge](https://github.com/rb1whitney/agy-swarm-bridge), [pi-swarm-bridge](https://github.com/rb1whitney/pi-swarm-bridge) | [One Harness Is the Easy Answer. It's Also Wrong.](https://medium.com/@rb1whitney/one-harness-is-the-easy-answer-its-also-wrong-af6cd0ed273e) |
+| What can't you hand off to an agent? | — | [You Can Hand Off the Work. Not the Journey.](https://medium.com/@rb1whitney/you-can-hand-off-the-work-not-the-journey-2b3c040d8064) |
 | Map or search for coding agents? | [ast-context-map](https://github.com/rb1whitney/ast-context-map) | [Stop Dumping Raw Code into LLMs](https://medium.com/@rb1whitney/stop-dumping-raw-code-into-llms-why-semantic-graphs-lead-to-scalable-ai-agents-707c9c3220b0), then [Semantic Code Graphs Work. That's the Problem.](https://medium.com/@rb1whitney/semantic-code-graphs-work-thats-the-problem-d76d4552e6b9) |
 | How far is my laptop from the cloud? | [managed-cloud-infra](https://github.com/rb1whitney/managed-cloud-infra) | [Your Laptop Cluster Isn't the Cloud](https://medium.com/@rb1whitney/your-laptop-cluster-isnt-the-cloud-0e86f0030443) |
 | One agent, every tool? | [agentic-project-factory](https://github.com/rb1whitney/agentic-project-factory) | [Taming Multi-Agent Workflows](https://medium.com/@rb1whitney/taming-multi-agent-workflows-7eec951375cf) |
